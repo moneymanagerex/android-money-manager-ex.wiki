@@ -49,7 +49,7 @@ The database that <a href="Home">MoneyManagerEx for Android</a> generates, known
 <a href="Home">MoneyManagerEx for Android</a>, has a feature that allows you to enter a Passcode to protect the data on your device.
 <p></p>
 <h2><a name="Dropbox"></a>Dropbox</h2>
-<a href="DropboxSync">See the pages dedicated to sync with Dropbox</a>
+<a href="MoneyManagerEx for Android: Dropbox synchronization">See the pages dedicated to sync with Dropbox</a>
 <p></p>
 <h2><a name="Accounts"></a>Accounts</h2>
 What is an Account in <a href="Home">MoneyManagerEx for Android?</a> Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
