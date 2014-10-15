@@ -1,4 +1,4 @@
-<h1><a name="MoneyManagerEx_for_Android"></a><a href="Home">MoneyManagerEx</a> for Android</h1>
+<h1><a name="MoneyManagerEx_for_Android"></a><a href="Home">MoneyManagerEx for Android</a></h1>
 <ul>
 <li><a href="User Manual#Introduction">Introduction</a></li>
 <li><a href="User Manual#Concepts">Concepts</a></li>
@@ -20,16 +20,16 @@
 <li><a href="User Manual#FAQ">FAQ</a></li>
 </ul>
 <h2><a name="Introduction"></a>Introduction</h2>
-<a href="MoneyManagerEx">MoneyManagerEx</a> for Android is a port of the PC/Desktop personal finance application, currently available for Windows, Mac OSX and LINUX. It maintains the best features of its sisters' Desktop applications, while adding mobility and synchronization.
+<a href="Home">MoneyManagerEx for Android</a> is a port of the PC/Desktop personal finance application, currently available for Windows, Mac OSX and LINUX. It maintains the best features of its sisters' Desktop applications, while adding mobility and synchronization.
 <p></p>
-The primary goal of <a href="MoneyManagerEx">MoneyManagerEx</a> for Android and <strong><a href="MoneyManagerEx">MoneyManagerEx</a> for Android</strong> is to simplify the process of tracking financial information, in an easy to use program that can be used as regular as necessary, to help us keep track of where our money comes from and more importantly, where our money goes, in order to make better financial decisions for our future.
+The primary goal of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a></strong> is to simplify the process of tracking financial information, in an easy to use program that can be used as regular as necessary, to help us keep track of where our money comes from and more importantly, where our money goes, in order to make better financial decisions for our future.
 <p></p>
-Think of <a href="MoneyManagerEx">MoneyManagerEx</a> for Android and <strong><a href="MoneyManagerEx">MoneyManagerEx</a> for Android</strong> as a computer checkbook which enables you to balance your accounts, organize, manage and generate reports for your finances.
+Think of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a></strong> as a computer checkbook which enables you to balance your accounts, organize, manage and generate reports for your finances.
 <p></p>
-<strong>With <a href="MoneyManagerEx">MoneyManagerEx</a> for Android, and synchronization via Dropbox, you can keep under control your finances, no matter where you will find.</strong>
+<strong>With <a href="Home">MoneyManagerEx for Android</a>, and synchronization via Dropbox, you can keep under control your finances, no matter where you will find.</strong>
 <p></p>
 <h2><a name="Concepts"></a>Concepts</h2>
-<a href="MoneyManagerEx">MoneyManagerEx</a> is organizing the finance real through the concepts of operations.
+<a href="Home">MoneyManagerEx</a> is organizing the finance real through the concepts of operations.
 <p></p>
 <strong>Deposit</strong> (Income): when you receive money from someone, or a service we provide for the sale of a product.<br>
 <strong>Withdrawal</strong> (Expenses): when you spend money for a service that uses or to purchase a product.<br>
@@ -41,18 +41,18 @@ Think of <a href="MoneyManagerEx">MoneyManagerEx</a> for Android and <strong><a 
 <strong>Currency</strong>: used to perform the transactions.<br>
 <p></p>
 <h2><a name="Database"></a>Database</h2>
-The database that <a href="MoneyManagerEx">MoneyManagerEx</a> for Android generates, known as the <strong>.mmb</strong> file, becomes an important file for you to maintain. Depending on circumstances, security features such as encryption can be employed, which is recognized as a <strong>.emb</strong> file. This is where we can attach a password to the database, and will require a password every time <a href="MoneyManagerEx">MoneyManagerEx</a> for Android is opened.
+The database that <a href="Home">MoneyManagerEx for Android</a> generates, known as the <strong>.mmb</strong> file, becomes an important file for you to maintain. Depending on circumstances, security features such as encryption can be employed, which is recognized as a <strong>.emb</strong> file. This is where we can attach a password to the database, and will require a password every time <a href="Home">MoneyManagerEx for Android</a> is opened.
 <strong><em>Unfortunately, the encryption features of the database <span style="color:red;background-color:yellow;">WIKI PARSE WARNING: unterminated '_'!</span></em></strong>.emb* is not yet available for the Android version_<strong></strong>
 <p></p>
 <h3><a name="Encrypted_Database"></a>Encrypted Database</h3>
-<strong>Important: <em><a href="MoneyManagerEx">MoneyManagerEx</a> for Android is not currently able to open the encrypted database (. Emb). Why? Android SQLite does not provide  encryption of databases, and unfortunately is not yet available a porting library wxSQLite on Android.</em></strong><br>
-<a href="MoneyManagerEx">MoneyManagerEx</a> for Android, has a feature that allows you to enter a Passcode to protect the data on your device.
+<strong>Important: <em><a href="Home">MoneyManagerEx for Android</a> is not currently able to open the encrypted database (. Emb). Why? Android SQLite does not provide  encryption of databases, and unfortunately is not yet available a porting library wxSQLite on Android.</em></strong><br>
+<a href="Home">MoneyManagerEx for Android</a>, has a feature that allows you to enter a Passcode to protect the data on your device.
 <p></p>
 <h2><a name="Dropbox"></a>Dropbox</h2>
 <a href="DropboxSync">See the pages dedicated to sync with Dropbox</a>
 <p></p>
 <h2><a name="Accounts"></a>Accounts</h2>
-What is an Account in <a href="MoneyManagerEx">MoneyManagerEx</a>? Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
+What is an Account in <a href="Home">MoneyManagerEx</a>? Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
 <p></p>
 To create a new account, from the menu, Manage → Account → Add (+)
 <p></p>
@@ -73,7 +73,7 @@ The <strong>Status</strong> of the account can be set to "Open" or "Closed". Clo
 Once you have created an account, you can edit any of the account information fields using the menu: Manage → Account. A list of your accounts will appear, and holding on an account you can choose to edit or delete it.
 <p></p>
 <h2><a name="Transactions"></a>Transactions</h2>
-What is an Transaction in <a href="MoneyManagerEx">MoneyManagerEx</a>? A transaction is any action of money movement, whether of a withdrawal or deposit.
+What is an Transaction in <a href="Home">MoneyManagerEx</a>? A transaction is any action of money movement, whether of a withdrawal or deposit.
 <p></p>
 To enter and view transactions from an account from the main screen select the desired account.
 Once in the account in which they wish to make of operations to create a new transaction, click the menu Add Transaction (+) to open the Add/Edit Transaction activity. Enter the details:
@@ -110,7 +110,7 @@ If you want to edit, delete or modify a transaction was a transaction hold over 
 <li>Reconciled Transactions: A transaction can be considered reconciled when the details of the transaction match that from the financial institution.  </li>
 </ul>
 <h2><a name="Currencies"></a>Currencies</h2>
-<a href="MoneyManagerEx">MoneyManagerEx</a> for Android can be used in all the nations of the world. The default application has taken into account the major world currencies. If the user's local currency is not present in the list of predefined currencies, the user can add one or more currencies or create your own custom list of currencies.
+<a href="Home">MoneyManagerEx for Android</a> can be used in all the nations of the world. The default application has taken into account the major world currencies. If the user's local currency is not present in the list of predefined currencies, the user can add one or more currencies or create your own custom list of currencies.
 <p></p>
 The currencies you can insert, edit, and delete from the Main Menu → Manage → Currency.
 <p></p>
@@ -126,7 +126,7 @@ For the insertion of a currency must be set the following fields:
 When more than one currency is being used, the Conversion to Base Rate needs to be set. This will allow the value of the currency to properly reflect the value at the base rate.
 <p></p>
 <h2><a name="Categories"></a>Categories</h2>
-What is Category for <a href="MoneyManagerEx">MoneyManagerEx</a> for Android? The category indicates the reason why there has been an output or for which you have received an entry.
+What is Category for <a href="Home">MoneyManagerEx for Android</a>? The category indicates the reason why there has been an output or for which you have received an entry.
 <p></p>
 <em>Example: If you want to store the expense done for the repair of the car, you should select 'Auto' as a category and 'Maintenance' as Subcategory.</em>
 <p></p>
@@ -138,7 +138,7 @@ For the management of categories from the main menu, Manage → Category.
 To edit or delete a category hold on the desired category, it will open a context menu with the available actions.
 <p></p>
 <h2><a name="Payees"></a>Payees</h2>
-What is Payee for <a href="MoneyManagerEx">MoneyManagerEx</a> for Android? The payee is a subject (person, company or organization) to whom the money goes or comes from.
+What is Payee for <a href="Home">MoneyManagerEx for Android</a>? The payee is a subject (person, company or organization) to whom the money goes or comes from.
 <p></p>
 You can manage the Payees from main menu: Manage → Payee
 <p></p>
@@ -147,7 +147,7 @@ To add a new Payee, click Add (+), and in the dialog, enter the name of the Paye
 To edit or delete a Payee hold on the desired Payee will open a context menu with the possible operations.
 <p></p>
 <h2><a name="Repeating_Transactions"></a>Repeating Transactions</h2>
-When you have operations that occur at expiration or at regular intervals, such as paying bills or the payment of salary, <a href="MoneyManagerEx">MoneyManagerEx</a> for Android allows you to set operations such as Repeating.
+When you have operations that occur at expiration or at regular intervals, such as paying bills or the payment of salary, <a href="Home">MoneyManagerEx for Android</a> allows you to set operations such as Repeating.
 <p></p>
 These operations:  Will be displayed from 14 days before the deadline in the Home Page under "Upcoming Transactions."
 <p></p>
@@ -166,7 +166,7 @@ Upon the expiration of one or more Repeating Transactions, the device will displ
 You may decide to enter the transaction with the stated expire, or ignore it and go to the next expire.
 <p></p>
 <h2><a name="Transaction_Filter"></a>Transaction Filter</h2>
-<a href="MoneyManagerEx">MoneyManagerEx</a> for Android allows you to search for transactions by setting the criteria, such as from date to date, all transactions of an account, transactions by state, by amount or notes.
+<a href="Home">MoneyManagerEx for Android</a> allows you to search for transactions by setting the criteria, such as from date to date, all transactions of an account, transactions by state, by amount or notes.
 <p></p>
 <h2><a name="Settings"></a>Settings</h2>
 <ul>
@@ -203,15 +203,15 @@ You may decide to enter the transaction with the stated expire, or ignore it and
 </ul>
 <li>Dropbox: <a href="DropboxSync">See the pages dedicated to sync with Dropbox</a></li>
 <li>Donate: if the application is to your liking, you can contribute by making a donation of € 1.50 to the development team.</li>
-<li>Info: show version number of <a href="MoneyManagerEx">MoneyManagerEx</a> for Android.</li>
+<li>Info: show version number of <a href="Home">MoneyManagerEx for Android</a>.</li>
 </ul>
   
 <h2><a name="FAQ"></a>FAQ</h2>
-<strong>Q. </strong>My local currency is not available in <a href="MoneyManagerEx">MoneyManagerEx</a> for Android . How do I use it?<br>
-<strong>A. </strong>In <a href="MoneyManagerEx">MoneyManagerEx</a> for Android the main world currencies have been inserted. However you can add a new currency at any time. <a href="User Manual#Currencies">See the instructions on currencies</a>
+<strong>Q. </strong>My local currency is not available in <a href="Home">MoneyManagerEx for Android</a> . How do I use it?<br>
+<strong>A. </strong>In <a href="Home">MoneyManagerEx for Android</a> the main world currencies have been inserted. However you can add a new currency at any time. <a href="User Manual#Currencies">See the instructions on currencies</a>
 <p></p>
-<strong>Q. </strong>Can I use the encrypted database in <a href="MoneyManagerEx">MoneyManagerEx</a> for Android?<br>
+<strong>Q. </strong>Can I use the encrypted database in <a href="Home">MoneyManagerEx for Android</a>?<br>
 <strong>A. </strong>It is still possible to use the encrypted database. <a href="User Manual#Encrypted_Database">See the motivations here</a>
 <p></p>
-<strong>Q. </strong>How can I help the development team to translate <a href="MoneyManagerEx">MoneyManagerEx</a> for Android in my language?<br>
-<strong>A. </strong>You can help the development team by participating in the project <a href="MoneyManagerEx">MoneyManagerEx</a> for Android on <a href="https://crowdin.net/project/android-money-manager-ex">Crowdin.net</a>, and translating the strings in your language.
+<strong>Q. </strong>How can I help the development team to translate <a href="Home">MoneyManagerEx for Android</a> in my language?<br>
+<strong>A. </strong>You can help the development team by participating in the project <a href="Home">MoneyManagerEx for Android</a> on <a href="https://crowdin.net/project/android-money-manager-ex">Crowdin.net</a>, and translating the strings in your language.
