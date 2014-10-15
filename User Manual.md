@@ -1,23 +1,23 @@
 <h1><a name="MoneyManagerEx_for_Android"></a><a href="MoneyManagerEx">MoneyManagerEx</a> for Android</h1>
 <ul>
-<li><a href="UserManual#Introduction">Introduction</a></li>
-<li><a href="UserManual#Concepts">Concepts</a></li>
-<li><a href="UserManual#Database">Database</a></li>
+<li><a href="User Manual#Introduction">Introduction</a></li>
+<li><a href="User Manual#Concepts">Concepts</a></li>
+<li><a href="User Manual#Database">Database</a></li>
 <ul>
-<li><a href="UserManual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a></li>
+<li><a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a></li>
 </ul>
-<li><a href="UserManual#Dropbox">Synchronize with Dropbox</a></li>
-<li><a href="UserManual#Accounts">Accounts</a></li>
-<li><a href="UserManual#Transactions">Transactions</a></li>
+<li><a href="User Manual#Dropbox">Synchronize with Dropbox</a></li>
+<li><a href="User Manual#Accounts">Accounts</a></li>
+<li><a href="User Manual#Transactions">Transactions</a></li>
 <ul>
-<li><a href="UserManual#Reconciling_and_Balancing_Transactions">Reconciling and Balancing Transactions</a></li>
+<li><a href="User Manual#Reconciling_and_Balancing_Transactions">Reconciling and Balancing Transactions</a></li>
 </ul>
-<li><a href="UserManual#Currencies">Currencies</a></li>
-<li><a href="UserManual#Payees">Payees</a></li>
-<li><a href="UserManual#Repeating_Transactions">Repeating Transactions</a></li>
-<li><a href="UserManual#Transaction_Filter">Transaction Filter</a></li>
-<li><a href="UserManual#Settings">Settings</a></li>
-<li><a href="UserManual#FAQ">FAQ</a></li>
+<li><a href="User Manual#Currencies">Currencies</a></li>
+<li><a href="User Manual#Payees">Payees</a></li>
+<li><a href="User Manual#Repeating_Transactions">Repeating Transactions</a></li>
+<li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
+<li><a href="User Manual#Settings">Settings</a></li>
+<li><a href="User Manual#FAQ">FAQ</a></li>
 </ul>
 <h2><a name="Introduction"></a>Introduction</h2>
 <a href="MoneyManagerEx">MoneyManagerEx</a> for Android is a port of the PC/Desktop personal finance application, currently available for Windows, Mac OSX and LINUX. It maintains the best features of its sisters' Desktop applications, while adding mobility and synchronization.
@@ -208,10 +208,10 @@ You may decide to enter the transaction with the stated expire, or ignore it and
   
 <h2><a name="FAQ"></a>FAQ</h2>
 <strong>Q. </strong>My local currency is not available in <a href="MoneyManagerEx">MoneyManagerEx</a> for Android . How do I use it?<br>
-<strong>A. </strong>In <a href="MoneyManagerEx">MoneyManagerEx</a> for Android the main world currencies have been inserted. However you can add a new currency at any time. <a href="UserManual#Currencies">See the instructions on currencies</a>
+<strong>A. </strong>In <a href="MoneyManagerEx">MoneyManagerEx</a> for Android the main world currencies have been inserted. However you can add a new currency at any time. <a href="User Manual#Currencies">See the instructions on currencies</a>
 <p></p>
 <strong>Q. </strong>Can I use the encrypted database in <a href="MoneyManagerEx">MoneyManagerEx</a> for Android?<br>
-<strong>A. </strong>It is still possible to use the encrypted database. <a href="UserManual#Encrypted_Database">See the motivations here</a>
+<strong>A. </strong>It is still possible to use the encrypted database. <a href="User Manual#Encrypted_Database">See the motivations here</a>
 <p></p>
 <strong>Q. </strong>How can I help the development team to translate <a href="MoneyManagerEx">MoneyManagerEx</a> for Android in my language?<br>
 <strong>A. </strong>You can help the development team by participating in the project <a href="MoneyManagerEx">MoneyManagerEx</a> for Android on <a href="https://crowdin.net/project/android-money-manager-ex">Crowdin.net</a>, and translating the strings in your language.
