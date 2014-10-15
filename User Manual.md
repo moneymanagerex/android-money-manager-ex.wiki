@@ -73,7 +73,7 @@ The <strong>Status</strong> of the account can be set to "Open" or "Closed". Clo
 Once you have created an account, you can edit any of the account information fields using the menu: Manage → Account. A list of your accounts will appear, and holding on an account you can choose to edit or delete it.
 <p></p>
 <h2><a name="Transactions"></a>Transactions</h2>
-What is an Transaction in <a href="Home">MoneyManagerEx for Android</a> A transaction is any action of money movement, whether of a withdrawal or deposit.
+What is an Transaction in <a href="Home">MoneyManagerEx for Android</a>? A transaction is any action of money movement, whether of a withdrawal or deposit.
 <p></p>
 To enter and view transactions from an account from the main screen select the desired account.
 Once in the account in which they wish to make of operations to create a new transaction, click the menu Add Transaction (+) to open the Add/Edit Transaction activity. Enter the details:
