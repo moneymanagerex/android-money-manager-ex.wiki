@@ -52,7 +52,7 @@ The database that <a href="Home">MoneyManagerEx for Android</a> generates, known
 <a href="DropboxSync">See the pages dedicated to sync with Dropbox</a>
 <p></p>
 <h2><a name="Accounts"></a>Accounts</h2>
-What is an Account in <a href="Home">MoneyManagerEx</a>? Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
+What is an Account in <a href="Home">MoneyManagerEx for Android</a> Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
 <p></p>
 To create a new account, from the menu, Manage → Account → Add (+)
 <p></p>
@@ -73,7 +73,7 @@ The <strong>Status</strong> of the account can be set to "Open" or "Closed". Clo
 Once you have created an account, you can edit any of the account information fields using the menu: Manage → Account. A list of your accounts will appear, and holding on an account you can choose to edit or delete it.
 <p></p>
 <h2><a name="Transactions"></a>Transactions</h2>
-What is an Transaction in <a href="Home">MoneyManagerEx</a>? A transaction is any action of money movement, whether of a withdrawal or deposit.
+What is an Transaction in <a href="Home">MoneyManagerEx for Android</a> A transaction is any action of money movement, whether of a withdrawal or deposit.
 <p></p>
 To enter and view transactions from an account from the main screen select the desired account.
 Once in the account in which they wish to make of operations to create a new transaction, click the menu Add Transaction (+) to open the Add/Edit Transaction activity. Enter the details:
