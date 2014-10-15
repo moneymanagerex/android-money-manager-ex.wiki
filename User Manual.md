@@ -1,4 +1,4 @@
-<h1><a name="MoneyManagerEx_for_Android"></a><a href="MoneyManagerEx">MoneyManagerEx</a> for Android</h1>
+<h1><a name="MoneyManagerEx_for_Android"></a><a href="Home">MoneyManagerEx</a> for Android</h1>
 <ul>
 <li><a href="User Manual#Introduction">Introduction</a></li>
 <li><a href="User Manual#Concepts">Concepts</a></li>
