@@ -52,7 +52,7 @@ The database that <a href="Home">MoneyManagerEx for Android</a> generates, known
 <a href="DropboxSync">See the pages dedicated to sync with Dropbox</a>
 <p></p>
 <h2><a name="Accounts"></a>Accounts</h2>
-What is an Account in <a href="Home">MoneyManagerEx for Android</a> Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
+What is an Account in <a href="Home">MoneyManagerEx for Android?</a> Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
 <p></p>
 To create a new account, from the menu, Manage → Account → Add (+)
 <p></p>
