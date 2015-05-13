@@ -1,0 +1,1 @@
+Here is a brief description on how to send a log (in Android it is called a logcat) of system events. This log is helpful to us in order to troubleshoot issues that might be specific to a certain device, version of Android, or individual environment on your device.
