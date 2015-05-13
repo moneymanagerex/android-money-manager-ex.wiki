@@ -1,6 +1,8 @@
 Here is a brief description on how to send a log (in Android it is called a logcat) of system events. This log is helpful to us in order to troubleshoot issues that might be specific to a certain device, version of Android, or individual environment on your device.
 
-Once you have Money Manager Ex for Android open, tap the menu icon in the top left corner. This will open a drawer with main options.
+Once you have Money Manager Ex for Android open, tap the menu icon in the top left corner. 
+
+This will open a drawer with main options.
 
 In this list, select About. This will open the About screen with the details about our project. The last link in the list there is Logcat. 
 Click this link to open the logcat window.
