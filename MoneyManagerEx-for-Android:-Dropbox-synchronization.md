@@ -1,12 +1,12 @@
 <h2><b>MoneyManagerEx for Android</b></h2>
 <h3>Database synchronization with the MoneyManagerEx for Windows/Linux/Mac using the Dropbox service.</h3>
 <p><b>Prerequisite:</b> have a dropbox account. If you still do not have it go to www.dropbox.com and create a new account.</p>
-<ul id="lists">
+<ul>
 	<li>Connect MoneyManagerEx for Android with Dropbox. Select "Link to Dropbox." If your device has installed the Dropbox app, it automatically opens and asks you to authorize MoneyManagerEx for Android to access your Dropbox. If you have not installed the Dropbox app on your device, Android open the browser on the login page of Dropbox. After logging in, you will be asked to authorize MoneyManagerEx for Android to access your Dropbox.</li>
 	<li>If you authorize MoneyManagerEx for Android, the first time will be created automatically by Dropbox, the folder <i><i>/Apps/MoneyManagerEx Mobile</i></i> within your Dropbox space. The folder should never be created manually!</li>
 </ul>
 
-<ul id="lists">
+<ul>
 <a name="mmb_exists" style="margin:0px 0px 0px 15px;"><h3><b>I already use a database for the desktop version</b></h3></a>
 	<li>If you already have a database (mmb) of MoneyManagerEx Desktop Version, you must copy or move the file (s) inside the folder <i>/Apps/MoneyManagerEx Mobile</i> (recommended use the computer for this operation).</li>
 	<li>From the Dropbox settings of MoneyManagerEx for Android, click "Dropbox linked file". Application will open a new window with all the files in the folder <i>/Apps/MoneyManagerEx Mobile</i>. Select the file you want to connect and come back.</li>
@@ -25,3 +25,5 @@
 	<li><b>Q. </b>I want to synchronize MoneyManagerEx for Android with other cloud services (Drive, Box.net, Wuala, etc. ..). How can I do?<br><b>A. </b>In MoneyManagerEx for Android the only cloud storage service available is Dropbox. If you want to use the database with other cloud storage services, you'll want to locate on Google Play the application that allows you to synchronize with your service. The database will be saved in the external memory of the device, and then open with MoneyManagerEx for Android
 	<li><b>Q. </b>After a sync I no longer see my data. I lost all the data in my database?<br><b>A. </b>Quiet you have not lost anything! In rare cases, when you synchronize the database is not downloaded properly, and it is no longer usable for MoneyManagerEx for Android. In these cases, we'll want to force a download of the database to dropbox. If it still does not work, we recommend that you delete the files in /com.money.manager.ex/dropbox/ and force the download of the file.
 	<li><b>Q. </b>Can I restore a previous version of the database?<br><b>A. </b>Of course I do. Dropbox keeps all versions of all your files. <a href="https://www.dropbox.com/help/11/">Here you can find the Dropbox guide on how restore file</a>
+</li>
+</ul>
