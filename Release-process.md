@@ -1,0 +1,9 @@
+As the release process is getting more and more complex, here is a handy list to assist any person performing it:
+
+- Update the translations from Crowdin
+- Set the build type to Release
+- Update the version number in build.gradle
+- Update the changelog in the app.
+- Build the new .apk
+- Create a release on GitHub with the latest .apk file. Copy the changelog items.
+- Create a new version on Google Play with the latest .apk file. Copy the changelog items.
