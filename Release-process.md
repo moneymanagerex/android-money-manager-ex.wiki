@@ -7,3 +7,7 @@ As the release process is getting more and more complex, here is a handy list to
 - Build the new .apk
 - Create a release on GitHub with the latest .apk file. Copy the changelog items.
 - Create a new version on Google Play with the latest .apk file. Copy the changelog items.
+
+The suggested release schedule is 
+- weekly, for Beta versions
+- monthly, for Release versions
