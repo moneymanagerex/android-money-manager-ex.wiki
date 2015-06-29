@@ -12,3 +12,4 @@ As the release process is getting more and more complex, here is a handy list to
 The suggested release schedule is 
 - weekly, for Beta versions
 - monthly, for Release versions
+but it will depend on the number and type of changes contained.
