@@ -1,7 +1,7 @@
 As the release process is getting more and more complex, here is a handy list to assist any person performing it:
 
 - Update the translations from Crowdin
-- Set the build type to Release
+- Set the build type to Release (Select the project in Android Studio & press F4. Then set the build to release)
 - Update the version number in build.gradle
 - Update the changelog in the app.
 - Build the new .apk
