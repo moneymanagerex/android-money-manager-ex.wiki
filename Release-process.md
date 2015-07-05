@@ -1,7 +1,7 @@
 As the release process is getting more and more complex, here is a handy list to assist any person performing it:
 
 - Update the translations from Crowdin
-- Set the build type to Release (Build -> Select Build variant)
+- <s>Set the build type to Release (Build -> Select Build variant)</s> This is done automatically
 - Update the version number in build.gradle
 - Update the changelog in the app.
 - Commit all changes and create a new Tag in source control, naming it the next version number.
