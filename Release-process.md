@@ -9,6 +9,10 @@ As the release process is getting more and more complex, here is a handy list to
 - Create a release on GitHub with the latest .apk file. Copy the changelog items.
 - Create a new version on Google Play with the latest .apk file. Copy the changelog items.
 
+The app is to be published on
+- Google Play ([developer console](https://play.google.com/apps/publish))
+- Amazon ([developer console](https://developer.amazon.com/home.html))
+
 The suggested release schedule is 
 - weekly, for Beta versions
 - monthly, for Release versions
