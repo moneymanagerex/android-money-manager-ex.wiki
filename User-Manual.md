@@ -6,7 +6,7 @@
 <ul>
 <li><a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a></li>
 </ul>
-<li><a href="User Manual#Dropbox">Synchronize with Dropbox</a></li>
+- [Dropbox Synchronization](Dropbox-synchronization)
 - <a href="User Manual#Accounts">Accounts</a>
 - [Transactions](Transactions)
   - [Void transaction](Void-Transaction)
@@ -28,7 +28,8 @@ Think of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a
 <p></p>
 <strong>With <a href="Home">MoneyManagerEx for Android</a>, and synchronization via Dropbox, you can keep under control your finances, no matter where you will find.</strong>
 <p></p>
-<h2><a name="Concepts"></a>Concepts</h2>
+
+## <a name="Concepts"></a>Concepts
 <a href="Home">MoneyManagerEx</a> is organizing the finance real through the concepts of operations.
 <p></p>
 <strong>Deposit</strong> (Income): when you receive money from someone, or a service we provide for the sale of a product.<br>
@@ -39,25 +40,22 @@ Think of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a
 <strong>Category</strong>: identifies the reason for the transaction income or expense.<br>
 <strong>Transfer</strong>: transfer money from one place to another.<br>
 <strong>Currency</strong>: used to perform the transactions.<br>
-<p></p>
-<h2><a name="Database"></a>Database</h2>
+
+## <a name="Database"></a>Database
 The database that <a href="Home">MoneyManagerEx for Android</a> generates, known as the <strong>.mmb</strong> file, becomes an important file for you to maintain. Depending on circumstances, security features such as encryption can be employed, which is recognized as a <strong>.emb</strong> file. This is where we can attach a password to the database, and will require a password every time <a href="Home">MoneyManagerEx for Android</a> is opened.
 <strong><em>Unfortunately, the encryption features of the database <span style="color:red;background-color:yellow;">WIKI PARSE WARNING: unterminated '_'!</span></em></strong>.emb* is not yet available for the Android version_<strong></strong>
-<p></p>
-<h3><a name="Encrypted_Database"></a>Encrypted Database</h3>
+
+### <a name="Encrypted_Database"></a>Encrypted Database
 <strong>Important: <em><a href="Home">MoneyManagerEx for Android</a> is not currently able to open the encrypted database (. Emb). Why? Android SQLite does not provide  encryption of databases, and unfortunately is not yet available a porting library wxSQLite on Android.</em></strong><br>
 <a href="Home">MoneyManagerEx for Android</a>, has a feature that allows you to enter a Passcode to protect the data on your device.
-<p></p>
-<h2><a name="Dropbox"></a>Dropbox</h2>
-<a href="MoneyManagerEx for Android: Dropbox synchronization">See the pages dedicated to sync with Dropbox</a>
-<p></p>
-<h2><a name="Accounts"></a>Accounts</h2>
+
+## <a name="Accounts"></a>Accounts
 What is an Account in <a href="Home">MoneyManagerEx for Android?</a> Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
-<p></p>
+
 To create a new account, from the menu, Manage → Account → Add (+)
-<p></p>
+
 <strong>Name of the Account</strong>: This is a required field. The recommendation is to name your accounts uniquely and in relation to real world accounts. Example: With <a href="CitiBank">CitiBank</a>, we have a Savings account and a credit card Visa account. You could name your accounts as "<a href="CitiBank">CitiBank</a> Savings" and “Citibank Visa”.<br>
-<p></p>
+
 <strong>Type of Account</strong>:
 <ol>
 <li><strong>“Checking” Account</strong>: This is the most common type of account such as checking accounts, savings accounts, and credit card accounts. It supports three types of operations: deposit, withdrawal and transfer.</li>
@@ -67,12 +65,12 @@ To keep track of more information on the accounts, you can insert the optional d
 For a correct management you must have the correct balance for the account you are entering, and this information must be entered in the "Initial Balance". Later to keep the account balance is sufficient to add the transactions that take place gradually over the date of the opening balance entered.
 <p></p>
 The <strong>Status</strong> of the account can be set to "Open" or "Closed". Closed accounts are those no longer active. The setting of this state is only one way to simplify the vision. When you start the application displays all the Accounts, but you can make it visible only open account by setting "View open accounts" (Manage → Settings → Display)
-<p></p>
+
 <strong>Currency</strong>: You can set the currency associated with the account and can be different to the base currency. The exchange rate of the currency can be changed using the menu: Manage → Currency
-<p></p>
+
 Once you have created an account, you can edit any of the account information fields using the menu: Manage → Account. A list of your accounts will appear, and holding on an account you can choose to edit or delete it.
-<p></p>
-<h2><a name="Currencies"></a>Currencies</h2>
+
+## <a name="Currencies"></a>Currencies
 <a href="Home">MoneyManagerEx for Android</a> can be used in all the nations of the world. The default application has taken into account the major world currencies. If the user's local currency is not present in the list of predefined currencies, the user can add one or more currencies or create your own custom list of currencies.
 <p></p>
 The currencies you can insert, edit, and delete from the Main Menu → Manage → Currency.
@@ -99,8 +97,8 @@ For the management of categories from the main menu, Manage → Category.
 <strong>To add a sub-category</strong>: Menu → Add <a href="SubCategory">SubCategory</a>. Select from the dropdown category of belonging, and insert the description of the <a href="SubCategory">SubCategory</a>.
 <p></p>
 To edit or delete a category hold on the desired category, it will open a context menu with the available actions.
-<p></p>
-<h2><a name="Payees"></a>Payees</h2>
+
+## <a name="Payees"></a>Payees
 What is Payee for <a href="Home">MoneyManagerEx for Android</a>? The payee is a subject (person, company or organization) to whom the money goes or comes from.
 <p></p>
 You can manage the Payees from main menu: Manage → Payee
@@ -108,7 +106,7 @@ You can manage the Payees from main menu: Manage → Payee
 To add a new Payee, click Add (+), and in the dialog, enter the name of the Payee.
 <p></p>
 To edit or delete a Payee hold on the desired Payee will open a context menu with the possible operations.
-<p></p>
+
 <h2><a name="Repeating_Transactions"></a>Repeating Transactions</h2>
 When you have operations that occur at expiration or at regular intervals, such as paying bills or the payment of salary, <a href="Home">MoneyManagerEx for Android</a> allows you to set operations such as Repeating.
 <p></p>
@@ -169,7 +167,7 @@ You may decide to enter the transaction with the stated expire, or ignore it and
 <li>Info: show version number of <a href="Home">MoneyManagerEx for Android</a>.</li>
 </ul>
   
-<h2><a name="FAQ"></a>FAQ</h2>
+## <a name="FAQ"></a>FAQ
 <strong>Q. </strong>My local currency is not available in <a href="Home">MoneyManagerEx for Android</a> . How do I use it?<br>
 <strong>A. </strong>In <a href="Home">MoneyManagerEx for Android</a> the main world currencies have been inserted. However you can add a new currency at any time. <a href="User Manual#Currencies">See the instructions on currencies</a>
 <p></p>
