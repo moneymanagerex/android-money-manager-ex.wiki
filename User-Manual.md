@@ -1,4 +1,5 @@
-<h1><a name="MoneyManagerEx_for_Android"></a><a href="Home">MoneyManagerEx for Android</a></h1>
+#<a name="MoneyManagerEx_for_Android"></a><a href="Home">MoneyManagerEx for Android</a>
+
 <ul>
 <li><a href="User Manual#Introduction">Introduction</a></li>
 <li><a href="User Manual#Concepts">Concepts</a></li>
@@ -8,6 +9,7 @@
 </ul>
 <li><a href="User Manual#Dropbox">Synchronize with Dropbox</a></li>
 <li><a href="User Manual#Accounts">Accounts</a></li>
+<li>
 <li><a href="User Manual#Transactions">Transactions</a></li>
 <ul>
 <li><a href="User Manual#Reconciling_and_Balancing_Transactions">Reconciling and Balancing Transactions</a></li>
