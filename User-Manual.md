@@ -10,7 +10,7 @@
 - <a href="User Manual#Accounts">Accounts</a>
 - [Transactions](Transactions)
   - [Void transaction](Void-Transaction)
-  - [Delete transaction](https://github.com/moneymanagerex/android-money-manager-ex/wiki/Transaction:Delete-Transaction)
+  - [Delete transaction](Delete-Transaction)
 - <a href="User Manual#Currencies">Currencies</a>
 <li><a href="User Manual#Payees">Payees</a></li>
 <li><a href="User Manual#Repeating_Transactions">Repeating Transactions</a></li>
