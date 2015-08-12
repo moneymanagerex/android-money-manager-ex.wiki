@@ -8,11 +8,7 @@
 </ul>
 <li><a href="User Manual#Dropbox">Synchronize with Dropbox</a></li>
 <li><a href="User Manual#Accounts">Accounts</a></li>
-<li>
-<li><a href="User Manual#Transactions">Transactions</a></li>
-<ul>
-<li><a href="User Manual#Reconciling_and_Balancing_Transactions">Reconciling and Balancing Transactions</a></li>
-</ul>
+- [Transactions](Transactions)
 <li><a href="User Manual#Currencies">Currencies</a></li>
 <li><a href="User Manual#Payees">Payees</a></li>
 <li><a href="User Manual#Repeating_Transactions">Repeating Transactions</a></li>
