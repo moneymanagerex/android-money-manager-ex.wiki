@@ -1,4 +1,4 @@
-# Money Manager Ex for Android Features
+# Money Manager Ex for Android
 
 - <a href="User Manual#Introduction">Introduction</a>
 - <a href="User Manual#Concepts">Concepts</a>
