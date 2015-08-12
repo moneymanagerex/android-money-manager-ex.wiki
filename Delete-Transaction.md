@@ -8,7 +8,7 @@ Identify the transaction you want deleted and long-press on it until it is selec
 
 <img src="http://i.imgur.com/3Poeilm.png" width="200px" />
 
-Then tap the menu and select the Delete Transaction item.
+Then tap the three-dots menu item to display additional options and select the Delete Transaction item.
 
 <img src="https://i.imgur.com/gCDSWUy.png" width="200px" />
 
