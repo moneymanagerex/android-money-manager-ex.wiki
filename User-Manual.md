@@ -11,15 +11,15 @@
 - [Transactions](Transactions)
   - [Void transaction](https://github.com/moneymanagerex/android-money-manager-ex/wiki/Transaction:Void-Transaction)
   - [Delete transaction](https://github.com/moneymanagerex/android-money-manager-ex/wiki/Transaction:Delete-Transaction)
-
-<li><a href="User Manual#Currencies">Currencies</a></li>
+- <a href="User Manual#Currencies">Currencies</a>
 <li><a href="User Manual#Payees">Payees</a></li>
 <li><a href="User Manual#Repeating_Transactions">Repeating Transactions</a></li>
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 <li><a href="User Manual#Settings">Settings</a></li>
-<li><a href="User Manual#FAQ">FAQ</a></li>
-</ul>
-<h2><a name="Introduction"></a>Introduction</h2>
+- <a href="User Manual#FAQ">FAQ</a>
+
+## <a name="Introduction"></a>Introduction
+
 <a href="Home">MoneyManagerEx for Android</a> is a port of the PC/Desktop personal finance application, currently available for Windows, Mac OSX and LINUX. It maintains the best features of its sisters' Desktop applications, while adding mobility and synchronization.
 <p></p>
 The primary goal of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a></strong> is to simplify the process of tracking financial information, in an easy to use program that can be used as regular as necessary, to help us keep track of where our money comes from and more importantly, where our money goes, in order to make better financial decisions for our future.
