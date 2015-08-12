@@ -9,7 +9,7 @@
 <li><a href="User Manual#Dropbox">Synchronize with Dropbox</a></li>
 - <a href="User Manual#Accounts">Accounts</a>
 - [Transactions](Transactions)
-  - [Void transaction](https://github.com/moneymanagerex/android-money-manager-ex/wiki/Transaction:Void-Transaction)
+  - [Void transaction](Void-Transaction)
   - [Delete transaction](https://github.com/moneymanagerex/android-money-manager-ex/wiki/Transaction:Delete-Transaction)
 - <a href="User Manual#Currencies">Currencies</a>
 <li><a href="User Manual#Payees">Payees</a></li>
