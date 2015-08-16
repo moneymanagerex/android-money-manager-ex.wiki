@@ -4,8 +4,10 @@
 - <a href="User Manual#Concepts">Concepts</a>
 - [Database](User Manual#Database)
   - <a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a>
-- [Dropbox Concepts](Dropbox-Concepts)
-- [Dropbox Synchronization](Dropbox-synchronization)
+- [Dropbox](Dropbox)
+  - [Dropbox Concepts](Dropbox-Concepts)
+  - [Setup](Dropbox-synchronization)
+  - [FAQ](Dropbox-FAQ)
 - <a href="User Manual#Accounts">Accounts</a>
 - [Transactions](Transactions)
   - [Void transaction](Void-Transaction)
