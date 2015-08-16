@@ -2,11 +2,9 @@
 
 - <a href="User Manual#Introduction">Introduction</a>
 - <a href="User Manual#Concepts">Concepts</a>
-- <a href="User Manual#Database">Database</a>
-<ul>
-<li><a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a></li>
-</ul>
-- [Dropbox Concept](dropbox-concept)
+- [Database](User Manual#Database)
+  - <a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a>
+- [Dropbox Concepts](Dropbox-Concepts)
 - [Dropbox Synchronization](Dropbox-synchronization)
 - <a href="User Manual#Accounts">Accounts</a>
 - [Transactions](Transactions)
