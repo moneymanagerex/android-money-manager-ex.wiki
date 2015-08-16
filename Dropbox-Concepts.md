@@ -13,13 +13,16 @@ The opposite direction is similar. As soon as you make a change on the desktop, 
 
 The characteristics of Dropbox synchronization on Android are described in this section.
 
-The Dropbox synchronization on Android requires an explicit notification from an application (in this case MMEX) requesting the notification.
+The Dropbox synchronization on Android requires an explicit notification from an application (in this case MMEX) requesting the notification. MoneyManagerEx for Android will initiate these update notifications after data modifications, based on your preferences in Settings -> Dropbox settings.
 
 ## Desktop
 
 The characteristics of Dropbox synchronization on a desktop platform are described in this section.
 
 Dropbox synchronization on desktop will do all the work on its own, compared to the Android version.
+
+When using the desktop MoneyManagerEx application, it is enough to simply open a database from the Dropbox folder and any changes will be automatically synchronized by Dropbox application. 
+You can see the activity of Dropbox application in the Dropbox icon in your operating system tray.
 
 ## Tips
 
