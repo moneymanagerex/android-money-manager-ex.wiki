@@ -2,7 +2,7 @@ Here we describe how MMEX for Android works with Dropbox to synchronize the data
 
 After the [initial setup](Dropbox-synchronization), you should end up with one or more devices connected to Dropbox service.
 
-There is a basic difference in how the Dropbox client works on Android in comparison to how it works on the desktop platforms. On Android it requires an explicit notification from an application, while on desktop it will do the job all by itself. These details are described in the separate sections below.
+There is a basic difference in how the Dropbox client works on Android in comparison to how it works on the desktop platforms. These details are described in the separate sections below.
 
 ## Basic Scenario
 
@@ -13,9 +13,13 @@ The opposite direction is similar. As soon as you make a change on the desktop, 
 
 The characteristics of Dropbox synchronization on Android are described in this section.
 
+The Dropbox synchronization on Android requires an explicit notification from an application (in this case MMEX) requesting the notification.
+
 ## Desktop
 
 The characteristics of Dropbox synchronization on a desktop platform are described in this section.
+
+Dropbox synchronization on desktop will do all the work on its own, compared to the Android version.
 
 ## Tips
 
