@@ -18,6 +18,7 @@
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 <li><a href="User Manual#Settings">Settings</a></li>
 - <a href="User Manual#FAQ">FAQ</a>
+- [Search](Search)
 
 ## <a name="Introduction"></a>Introduction
 
