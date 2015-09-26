@@ -14,7 +14,7 @@
   - [Delete transaction](Delete-Transaction)
 - <a href="User Manual#Currencies">Currencies</a>
 <li><a href="User Manual#Payees">Payees</a></li>
-<li><a href="User Manual#Repeating_Transactions">Repeating Transactions</a></li>
+<li><a href="User Manual#Repeating_Transactions">Recurring Transactions</a></li>
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 <li><a href="User Manual#Settings">Settings</a></li>
 - <a href="User Manual#FAQ">FAQ</a>
