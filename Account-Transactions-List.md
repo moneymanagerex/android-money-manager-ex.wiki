@@ -1,4 +1,4 @@
-![Transactions List](http://i.imgur.com/i6lYZmi.png)
+<img src="http://i.imgur.com/i6lYZmi.png" width="200px" />
 
 The transactions list displays the account transactions.
 
