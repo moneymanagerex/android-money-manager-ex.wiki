@@ -1,0 +1,11 @@
+![Transactions List](http://i.imgur.com/i6lYZmi.png)
+
+The transactions list displays the account transactions.
+
+The toolbar on top contains selectors for navigating the list. There are selectors for
+- account
+- visible period
+
+Changing the account will display the transactions for the selected account. This selector allows quick switching of accounts while staying in the same transactions view.
+
+Changing the visible period will display only the transactions for the desired period. This feature helps you to focus on a particular date range and hide all other transactions. This may also help the list to display quicker if you keep the date range shorter.
