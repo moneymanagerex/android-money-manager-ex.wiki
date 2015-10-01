@@ -10,6 +10,7 @@
   - [FAQ](Dropbox-FAQ)
 - <a href="User Manual#Accounts">Accounts</a>
 - [Transactions](Transactions)
+  - [Account Transactions List](Account Transactions List)
   - [Void transaction](Void-Transaction)
   - [Delete transaction](Delete-Transaction)
 - <a href="User Manual#Currencies">Currencies</a>
