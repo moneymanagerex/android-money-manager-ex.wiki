@@ -13,6 +13,8 @@ The app is to be published on
 - Google Play ([developer console](https://play.google.com/apps/publish))
 - Amazon ([developer console](https://developer.amazon.com/home.html))
 
+Update the [demo app](https://appetize.io/) with the latest build.
+
 The suggested release schedule is 
 - weekly, for Beta versions
 - monthly, for Release versions
