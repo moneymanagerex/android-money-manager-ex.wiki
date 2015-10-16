@@ -5,10 +5,11 @@
 
 ## <a name="Transactions"></a>Transactions
 
-What is an Transaction in <a href="Home">MoneyManagerEx for Android</a>? A transaction is any action of money movement, whether of a withdrawal or deposit.
+What is an Transaction in <a href="Home">MoneyManagerEx for Android</a>? A transaction is any money movement, including transfers, withdrawals, and deposits.
 
-To enter and view transactions from an account from the main screen select the desired account.
-Once in the account in which they wish to make of operations to create a new transaction, click the menu Add Transaction (+) to open the Add/Edit Transaction activity. Enter the details:
+To quickly enter a transaction, you can tap the Add Transaction (+) button in the main screen. 
+To edit and view transactions for an account, tap the desired account on the main screen. Once the account transactions are listed, click the menu Add Transaction (+) to open the Add/Edit Transaction activity. 
+Enter the details:
 
 - <strong>Date</strong>: This is generally the date of the transaction. Defaults to current day and can be changed.
 - <strong>Status</strong>:
