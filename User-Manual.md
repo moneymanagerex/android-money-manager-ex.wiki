@@ -13,6 +13,7 @@
   - [Account Transactions List](Account Transactions List)
   - [Void transaction](Void-Transaction)
   - [Delete transaction](Delete-Transaction)
+  - [Transfers](Transfers)
 - <a href="User Manual#Currencies">Currencies</a>
 <li><a href="User Manual#Payees">Payees</a></li>
 <li><a href="User Manual#Repeating_Transactions">Recurring Transactions</a></li>
