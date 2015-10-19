@@ -12,7 +12,7 @@ As the release process is getting more and more complex, here is a handy list to
 # Publishing the binaries
 
 The app is to be published on
-- GitHub: create a Release on GitHub with the latest .apk file. Copy the changelog items.
+- [Releases on GitHub](https://github.com/moneymanagerex/android-money-manager-ex/releases): create a Release on GitHub with the latest .apk file. Copy the changelog items.
 - Google Play ([developer console](https://play.google.com/apps/publish))
 - Amazon ([developer console](https://developer.amazon.com/home.html))
 - Update the [demo app](https://appetize.io/) with the latest build.
