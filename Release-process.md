@@ -20,7 +20,7 @@ The app is to be published on
 ## Release Notes
 
 - [Milestone on GitHub](https://github.com/moneymanagerex/android-money-manager-ex/milestones). Set the current version number in the version page on GitHub. A version contains all the linked issues on GitHub.
-- Twitter
+- [Twitter](https://twitter.com/mmexforandroid)
 - www.moneymanagerex.org
 
 # Schedule 
