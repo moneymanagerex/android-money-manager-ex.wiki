@@ -5,8 +5,8 @@ As the release process is getting more and more complex, here is a handy list to
   - Download translations made since the last build
 - Update the version number in build.gradle
 - Update the changelog in the app.
-- Create a new Tag in source control after committing all changes, naming it the next version number.
 - Build the new signed .apk for distribution
+- Create a new Tag in source control after committing all changes, naming it the next version number.
 
 # Publishing the binaries
 
