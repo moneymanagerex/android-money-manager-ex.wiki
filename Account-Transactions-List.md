@@ -1,11 +1,12 @@
-<img src="http://i.imgur.com/i6lYZmi.png" width="200px" /> &nbsp;
+<img src="http://i.imgur.com/izIyEou.png" width="200px" /> &nbsp;
 <img src="http://i.imgur.com/pwoDizf.png" width="200px" />
 
 The transactions list displays the account transactions.
 
-The toolbar on top contains selectors for navigating the list. There are selectors for
+The toolbar on top contains selectors for navigating the list. There are selectors for the following filters:
 - account
 - visible period
+- transaction status
 
 Changing the account will display the transactions for the selected account. This selector allows quick switching of accounts while staying in the same transactions view.
 
