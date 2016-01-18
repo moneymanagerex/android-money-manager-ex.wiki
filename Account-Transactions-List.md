@@ -1,5 +1,5 @@
 <img src="http://i.imgur.com/izIyEou.png" width="200px" /> &nbsp;
-<img src="http://i.imgur.com/pwoDizf.png" width="200px" />
+<img src="http://i.imgur.com/j9WyjMx.png" width="200px" />
 
 The transactions list displays the account transactions.
 
