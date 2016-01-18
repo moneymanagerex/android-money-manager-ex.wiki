@@ -6,7 +6,7 @@ The transactions list displays the account transactions.
 The toolbar on top contains selectors for navigating the list. There are selectors for the following filters:
 - account
 - visible period
-- transaction status
+- [transaction status](Transaction Status Filter)
 
 Changing the account will display the transactions for the selected account. This selector allows quick switching of accounts while staying in the same transactions view.
 
