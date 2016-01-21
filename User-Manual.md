@@ -15,6 +15,7 @@
   - [Delete transaction](Delete-Transaction)
   - [Transfers](Transfers)
   - [Transaction Status Filter](Transaction Status Filter)
+- [Categories](Categories)
 - [Currencies](Currencies)
 - <a href="User Manual#Payees">Payees</a>
 - <a href="User Manual#Repeating_Transactions">Recurring Transactions</a>
