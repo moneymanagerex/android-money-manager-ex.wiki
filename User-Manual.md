@@ -15,9 +15,9 @@
   - [Delete transaction](Delete-Transaction)
   - [Transfers](Transfers)
   - [Transaction Status Filter](Transaction Status Filter)
-- <a href="User Manual#Currencies">Currencies</a>
-<li><a href="User Manual#Payees">Payees</a></li>
-<li><a href="User Manual#Repeating_Transactions">Recurring Transactions</a></li>
+- [Currencies](Currencies)
+- <a href="User Manual#Payees">Payees</a>
+- <a href="User Manual#Repeating_Transactions">Recurring Transactions</a>
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 <li><a href="User Manual#Settings">Settings</a></li>
 - <a href="User Manual#FAQ">FAQ</a>
@@ -74,34 +74,6 @@ The <strong>Status</strong> of the account can be set to "Open" or "Closed". Clo
 <strong>Currency</strong>: You can set the currency associated with the account and can be different to the base currency. The exchange rate of the currency can be changed using the menu: Manage → Currency
 
 Once you have created an account, you can edit any of the account information fields using the menu: Manage → Account. A list of your accounts will appear, and holding on an account you can choose to edit or delete it.
-
-## <a name="Currencies"></a>Currencies
-<a href="Home">MoneyManagerEx for Android</a> can be used in all the nations of the world. The default application has taken into account the major world currencies. If the user's local currency is not present in the list of predefined currencies, the user can add one or more currencies or create your own custom list of currencies.
-<p></p>
-The currencies you can insert, edit, and delete from the Main Menu → Manage → Currency.
-<p></p>
-For the insertion of a currency must be set the following fields:
-<ul>
-<li>Name of Currency</li>
-<li>Currency symbol</li>
-<li>Scale and Base Rate Conversion</li>
-<li>Prefix and Suffix Symbol</li>
-<li>Separator for cents and Thousands</li>
-</ul>
-  
-When more than one currency is being used, the Conversion to Base Rate needs to be set. This will allow the value of the currency to properly reflect the value at the base rate.
-<p></p>
-<h2><a name="Categories"></a>Categories</h2>
-What is Category for <a href="Home">MoneyManagerEx for Android</a>? The category indicates the reason why there has been an output or for which you have received an entry.
-<p></p>
-<em>Example: If you want to store the expense done for the repair of the car, you should select 'Auto' as a category and 'Maintenance' as Subcategory.</em>
-<p></p>
-For the management of categories from the main menu, Manage → Category.
-<p></p>
-<strong>To add a category</strong>: Menu → Add Category. Enter the description of the category. <br>
-<strong>To add a sub-category</strong>: Menu → Add <a href="SubCategory">SubCategory</a>. Select from the dropdown category of belonging, and insert the description of the <a href="SubCategory">SubCategory</a>.
-<p></p>
-To edit or delete a category hold on the desired category, it will open a context menu with the available actions.
 
 ## <a name="Payees"></a>Payees
 What is Payee for <a href="Home">MoneyManagerEx for Android</a>? The payee is a subject (person, company or organization) to whom the money goes or comes from.
