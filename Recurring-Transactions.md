@@ -1,4 +1,4 @@
-# Recurring Transactions
+<img src="http://i.imgur.com/6fGJEJt.png" width="200px" />
 
 When you have operations that occur at expiration or at regular intervals, such as paying bills or a salary deposit, <a href="Home">MoneyManagerEx for Android</a> allows you to set operations such as Recurring Transactions.
 
