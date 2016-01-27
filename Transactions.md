@@ -3,12 +3,13 @@
 - [Account Transactions List](Account Transactions List)
 - <a href="#Reconciling_and_Balancing_Transactions">Reconciling and Balancing Transactions</a>
 
-## <a name="Transactions"></a>Transactions
-
 What is an Transaction in <a href="Home">MoneyManagerEx for Android</a>? A transaction is any money movement, including transfers, withdrawals, and deposits.
 
 To quickly enter a transaction, you can tap the Add Transaction (+) button in the main screen. 
 To edit and view transactions for an account, tap the desired account on the main screen. Once the account transactions are listed, click the menu Add Transaction (+) to open the Add/Edit Transaction activity. 
+
+<img src="http://i.imgur.com/4m5UHGM.png" width="200px" />
+
 Enter the details:
 
 - <strong>Date</strong>: This is generally the date of the transaction. Defaults to current day and can be changed.
