@@ -9,6 +9,8 @@ Due transactions can be entered into the register or skipped.
 
 These transactions are available in the Recurring Transactions section of the app. They can be accessed by selecting Repeating Transaction option from the drawer menu on the left.
 
+<img src="http://i.imgur.com/ixiAGzw.png" width="200px" />
+
 To create a new Repeating Transaction click Menu → Add (+). To set the Repeating Transaction must set the data as described:
 
 - Select in the first <a href="DropDown">DropDown</a> the Account
