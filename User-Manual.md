@@ -18,7 +18,7 @@
 - [Categories](Categories)
 - [Currencies](Currencies)
 - <a href="User Manual#Payees">Payees</a>
-- <a href="User Manual#Repeating_Transactions">Recurring Transactions</a>
+- [Recurring Transactions](Recurring Transactions)
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 <li><a href="User Manual#Settings">Settings</a></li>
 - <a href="User Manual#FAQ">FAQ</a>
@@ -48,14 +48,17 @@ Think of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a
 <strong>Currency</strong>: used to perform the transactions.<br>
 
 ## <a name="Database"></a>Database
+
 The database that <a href="Home">MoneyManagerEx for Android</a> generates, known as the <strong>.mmb</strong> file, becomes an important file for you to maintain. Depending on circumstances, security features such as encryption can be employed, which is recognized as a <strong>.emb</strong> file. This is where we can attach a password to the database, and will require a password every time <a href="Home">MoneyManagerEx for Android</a> is opened.
 <strong><em>Unfortunately, the encryption features of the database <span style="color:red;background-color:yellow;">WIKI PARSE WARNING: unterminated '_'!</span></em></strong>.emb* is not yet available for the Android version_<strong></strong>
 
 ### <a name="Encrypted_Database"></a>Encrypted Database
+
 <strong>Important: <em><a href="Home">MoneyManagerEx for Android</a> is not currently able to open the encrypted database (. Emb). Why? Android SQLite does not provide  encryption of databases, and unfortunately is not yet available a porting library wxSQLite on Android.</em></strong><br>
 <a href="Home">MoneyManagerEx for Android</a>, has a feature that allows you to enter a Passcode to protect the data on your device.
 
 ## <a name="Accounts"></a>Accounts
+
 What is an Account in <a href="Home">MoneyManagerEx for Android?</a> Account is all places where we keep the money, such as banks, several institutions or even our pockets.<br>
 
 To create a new account, from the menu, Manage → Account → Add (+)
@@ -77,6 +80,7 @@ The <strong>Status</strong> of the account can be set to "Open" or "Closed". Clo
 Once you have created an account, you can edit any of the account information fields using the menu: Manage → Account. A list of your accounts will appear, and holding on an account you can choose to edit or delete it.
 
 ## <a name="Payees"></a>Payees
+
 What is Payee for <a href="Home">MoneyManagerEx for Android</a>? The payee is a subject (person, company or organization) to whom the money goes or comes from.
 <p></p>
 You can manage the Payees from main menu: Manage → Payee
@@ -85,26 +89,8 @@ To add a new Payee, click Add (+), and in the dialog, enter the name of the Paye
 <p></p>
 To edit or delete a Payee hold on the desired Payee will open a context menu with the possible operations.
 
-<h2><a name="Repeating_Transactions"></a>Repeating Transactions</h2>
-When you have operations that occur at expiration or at regular intervals, such as paying bills or the payment of salary, <a href="Home">MoneyManagerEx for Android</a> allows you to set operations such as Repeating.
-<p></p>
-These operations:  Will be displayed from 14 days before the deadline in the Home Page under "Upcoming Transactions."
-<p></p>
-You can access the Repeating Transaction from the Main Menu → Manage → Repeating Transaction.
-<p></p>
-To create a new Repeating Transaction click Menu → Add (+). To set the Repeating Transaction must set the data as described:
-<ul>
-<li>Select in the first <a href="DropDown">DropDown</a> the Account</li>
-<li>Set the first expire of the transaction</li>
-<li>Set the frequency of the Repeating Transaction (daily, weekly, monthly, etc ...)</li>
-<li>Enter the number of times that the operation must be repeated. If you leave the field empty, it means that the operation will be repeated indefinitely.</li>
-</ul>
-If you want to edit or delete a Repeating Transaction, you should hold on Repeating Transaction desired.
-<p></p>
-Upon the expiration of one or more Repeating Transactions, the device will display a single notification for all Repeating Transaction expired. Clicking on it will open the interface of Repeating Transaction, and expire operations will be highlighted by a warning. <br>
-You may decide to enter the transaction with the stated expire, or ignore it and go to the next expire.
-<p></p>
-<h2><a name="Transaction_Filter"></a>Transaction Filter</h2>
+## <a name="Transaction_Filter"></a>Transaction Filter
+
 <a href="Home">MoneyManagerEx for Android</a> allows you to search for transactions by setting the criteria, such as from date to date, all transactions of an account, transactions by state, by amount or notes.
 <p></p>
 <h2><a name="Settings"></a>Settings</h2>
