@@ -1,5 +1,7 @@
 Money Manager Ex for Android includes Search functionality that currently searches all your transaction accounts.
 
+<img src="http://i.imgur.com/MEunk0A.png" width="200px" />
+
 Parameters that can be used for searching are all the ones available on a transaction:
 
 - Account
