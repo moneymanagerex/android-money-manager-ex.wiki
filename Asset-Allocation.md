@@ -24,7 +24,10 @@ For the purpose of the manual, we will use a simple allocation of
 - 37% bonds
 - 3% cash
 
-Each Asset Class can have sub-classes as shown for stocks in this case.
+## Sub-Allocations
+
+Each Asset Class can have sub-classes as shown for stocks in this case. 
+When an asset class has sub-classes, its allocation and value will be calculated by adding together its sub-classes. Manually entered allocation value will not be used in this case.
 
 ## Editing Allocations
 
