@@ -12,11 +12,23 @@ This will open the main Asset Allocation screen:
 
 Rotating the device into landscape mode will display the full version of the Asset Allocation:
 
-<img src="http://i.imgur.com/Jjgwstv.png?1" width="200px" />
+<img src="http://i.imgur.com/Jjgwstv.png?1" width="400px" />
 
 # Editing
 
+For the purpose of the manual, we will use a simple allocation of 
 
+- 60% stocks, of which
+  - 30% international stocks (50% of the parent allocation)
+  - 30% domestic stocks
+- 37% bonds
+- 3% cash
+
+Each Asset Class can have sub-classes as shown for stocks in this case.
+
+## Editing Allocations
+
+## Adding Stocks
 
 ## Cash
 
