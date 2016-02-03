@@ -1,4 +1,4 @@
-Asset Allocation is an important concept in investment. To use the Asset Allocation module in MoneyManagerEx (MMEX), you should know the basics of asset allocation and rebalancing, and have experience setting up and maintaining an asset allocation model. For some good articles on the topic see <a href="#related">Related links</a> section below.
+Asset Allocation is an important concept in investment. To use the Asset Allocation module in MoneyManagerEx (MMEX), you should know the basics of asset allocation and rebalancing, and have experience setting up and maintaining an asset allocation model. For some good articles on the topic see [Related links](#related) section below.
 
 The benefits of Asset Allocation module in MMEX is that it provides instantaneous feedback about your asset allocation based on the currency exchange rates and stock prices.
 
@@ -32,7 +32,7 @@ Each Asset Class can have sub-classes as shown for stocks in this case.
 
 ## Cash
 
-# <a id="related">Related Links</a>
+# <a name="related">Related Links</a>
 
 - [Asset Allocation](https://www.bogleheads.org/wiki/Asset_allocation) at Bogleheads
 - [Vanguard portfolio allocation models](https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations)
