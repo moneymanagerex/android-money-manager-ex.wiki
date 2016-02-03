@@ -40,7 +40,24 @@ Cash asset class will be created automatically and can be edited later to set th
 
 ## Adding Stocks
 
-Once an allocation is created and its desired percentage set, it is time to link stocks. Pressing the green plus button and then choosing
+Once an allocation is created and its desired percentage set, it is time to link stocks. Pressing the green plus button and then choosing Stocks,
+
+<img src="http://i.imgur.com/1Q5gjEJ.png" width="200px" />
+
+will display all non-assigned Stock symbols. Selecting a stock symbol will assign it to the current allocation class.
+
+# Previewing
+
+Asset Allocation can be previewed either by tapping the report icon while in Asset Allocation module, or by selecting it from the list of available Reports:
+
+<img src="http://i.imgur.com/o3NdPhZ.png" width="200px" />
+
+The preview will recalculate the allocations, the current values of asset classes, and the differences to the set allocations.
+The parameters that affect the asset allocation are
+- stock prices
+- currency exchange values
+
+Updating these will have an instant effect to your Asset Allocation preview.
 
 # <a name="related">Related Links</a>
 
