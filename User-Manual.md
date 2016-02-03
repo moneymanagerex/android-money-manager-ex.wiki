@@ -20,6 +20,7 @@
 - <a href="User Manual#Payees">Payees</a>
 - [Recurring Transactions](Recurring Transactions)
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
+- [Asset Allocation](Asset Allocation)
 <li><a href="User Manual#Settings">Settings</a></li>
 - <a href="User Manual#FAQ">FAQ</a>
 - [Search](Search)
