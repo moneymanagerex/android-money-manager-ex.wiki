@@ -1,0 +1,25 @@
+Asset Allocation is an important concept in investment. To use the Asset Allocation module in MoneyManagerEx (MMEX), you should know the basics of asset allocation and rebalancing, and have experience setting up and maintaining an asset allocation model.
+
+The benefits of Asset Allocation module in MMEX is that it provides instantaneous feedback about your asset allocation based on the currency exchange rates and stock prices.
+
+To open Asset Allocation in MoneyManagerEx for Android, tap the Asset Allocation link in the drawer:
+
+<img src="http://i.imgur.com/ixiAGzw.png" width="200px" />
+
+This will open the main Asset Allocation screen:
+
+<img src="http://i.imgur.com/TAO9h75.png" width="200px" />
+
+Rotating the device into landscape mode will display the full version of the Asset Allocation:
+
+<img src="http://i.imgur.com/Jjgwstv.png?1" width="200px" />
+
+# Editing
+
+
+
+## Cash
+
+# Related Links
+
+[Vanguard portfolio allocation models](https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations)
