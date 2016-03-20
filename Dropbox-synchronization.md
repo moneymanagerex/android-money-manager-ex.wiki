@@ -1,10 +1,14 @@
-<h2><b>MoneyManagerEx for Android</b></h2>
-<h3>Database synchronization with the MoneyManagerEx for Windows/Linux/Mac using the Dropbox service.</h3>
+## <b>MoneyManagerEx for Android</b>
+
+### Database synchronization with the MoneyManagerEx for Windows/Linux/Mac using the Dropbox service.
+
 <p><b>Prerequisite:</b> have a dropbox account. If you still do not have it go to www.dropbox.com and create a new account.</p>
-<ul>
-	<li>Connect MoneyManagerEx for Android with Dropbox. Select "Link to Dropbox." If your device has installed the Dropbox app, it automatically opens and asks you to authorize MoneyManagerEx for Android to access your Dropbox. If you have not installed the Dropbox app on your device, Android open the browser on the login page of Dropbox. After logging in, you will be asked to authorize MoneyManagerEx for Android to access your Dropbox.</li>
-	<li>If you authorize MoneyManagerEx for Android, the first time will be created automatically by Dropbox, the folder <i><i>/Apps/MoneyManagerEx Mobile</i></i> within your Dropbox space. The folder should never be created manually!</li>
-</ul>
+
+<img src="http://i.imgur.com/6oxdbRI.png" width="200px" />
+
+- Connect MoneyManagerEx for Android with Dropbox. Select "Link to Dropbox." If your device has installed the Dropbox app, it automatically opens and asks you to authorize MoneyManagerEx for Android to access your Dropbox. If you have not installed the Dropbox app on your device, Android open the browser on the login page of Dropbox. After logging in, you will be asked to authorize MoneyManagerEx for Android to access your Dropbox.</li>
+- If you authorize MoneyManagerEx for Android, the first time will be created automatically by Dropbox, the folder <i><i>/Apps/MoneyManagerEx Mobile</i></i> within your Dropbox space. The folder should never be created manually!
+
 
 <ul>
 <a name="mmb_exists" style="margin:0px 0px 0px 15px;"><h3><b>I already use a database for the desktop version</b></h3></a>
