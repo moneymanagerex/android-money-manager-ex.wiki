@@ -15,10 +15,10 @@
 <a name="mmb_not_exists" style="margin:0px 0px 0px 15px;"><h3><b>I've never used the desktop version and I want to synchronize the database on the device</b></h3></a>
 	<li>If you do not already have a file of mmb MoneyManagerEx Desktop Version, you must click on "Upload to Dropbox database." After approximately 10 seconds will start upload to Dropbox database currently in use. At the end of the device will notify the completion of the upload, and in the <i>/Apps/MoneyManagerEx Mobile</i> you will find a file named data.mmb.</li>
 
-<a name="other_settings" style="margin:0px 0px 0px 15px;"><h3><b>Other settings</b></h3></a>
+<a name="other_settings"><h3><b>Other settings</b></h3></a>
 
-	<li>Once you have made the link account and file, MoneyManagerEx for Android automatically syncs with Dropbox every x minutes set in the setting "Syncronization Interval". If you do not want to synchronize automatically set "Syncronization Interval" to zero.</li>
-	<li>It is important to set "Upload immediate database on the change". This setup enables MoneyManagerEx for Android to upload the database on Dropbox immediately after you make a change.</li>
-	<li>Use "Download database from Dropbox" or "Upload database to Dropbox" to force the operation to Download or Upload the database, in case of malfunctions.</li>
-	<li>When you linked your Dropbox account and the file in the main window activates the synchronization functionality on the top toolbar.</li>
+- Once you have made the link account and file, MoneyManagerEx for Android automatically syncs with Dropbox every x minutes set in the setting "Syncronization Interval". If you do not want to synchronize automatically set "Syncronization Interval" to zero.
+- It is important to set "Upload immediate database on the change". This setup enables MoneyManagerEx for Android to upload the database on Dropbox immediately after you make a change.
+- Use "Download database from Dropbox" or "Upload database to Dropbox" to force the operation to Download or Upload the database, in case of malfunctions.
+- When you linked your Dropbox account and the file in the main window activates the synchronization functionality on the top toolbar.
 
