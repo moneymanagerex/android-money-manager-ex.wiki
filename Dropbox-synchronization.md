@@ -5,6 +5,7 @@
 <p><b>Prerequisite:</b> have a dropbox account. If you still do not have it go to www.dropbox.com and create a new account.</p>
 
 <img src="http://i.imgur.com/6oxdbRI.png" width="200px" />
+<img src="http://i.imgur.com/uF1avlq.png" width="200px" />
 
 - Connect MoneyManagerEx for Android with Dropbox. Select "Link to Dropbox." If your device has installed the Dropbox app, it automatically opens and asks you to authorize MoneyManagerEx for Android to access your Dropbox. If you have not installed the Dropbox app on your device, Android open the browser on the login page of Dropbox. After logging in, you will be asked to authorize MoneyManagerEx for Android to access your Dropbox.</li>
 - If you authorize MoneyManagerEx for Android, the first time will be created automatically by Dropbox, the folder <i><i>/Apps/MoneyManagerEx Mobile</i></i> within your Dropbox space. The folder should never be created manually!
