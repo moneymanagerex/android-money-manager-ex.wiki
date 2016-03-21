@@ -10,13 +10,13 @@
   - Month Financial Year Start: Set the starting month of the financial year
   - Schedule Check Repeating Transaction Overdue: Indicate what time of day the application should check if there are repeating transaction overdue (default 08:00)
 - Display
-  - View open account: show only open accounts
-  - View favorite account: show only favorite accounts
-  - Show Transaction: Indicates the transaction to be displayed in the application. This allows to speed up the application in the reading of data.
-  - Shows the balance for each transaction: Shows the balance for each transaction. The display of balance could make the application slower
-  - Application Font: Select the font you want to give the application
-  - Application Font Size: Select the font size you want to give the application
-  - Theme: you can choose the theme of the application, including the Holo theme and the Light theme
+  - View open account: show only accounts that are open and hide the closed ones.
+  - View favorite account: show only favorite accounts, hide all the others.
+  - Show Transaction: Indicates the period for the transactions to be displayed in the transaction lists. This allows to speed up the display of data by reducing the number of transactions that are loaded from the database.
+  - Show the balance for each transaction: Shows the account balance for each transaction. The display of balance could make the application slower.
+  - Application Font: Select the font you want to use in the application.
+  - Application Font Size: Select the font size you want to use in the application.
+  - Theme: you can choose the theme of the application, including the Dark theme and the Light theme
 - Security
   - Active Passcode: you can activate passcode, with the introduction of the new passcode.
   - Edit Passcode: you can edit an existing passcode.
