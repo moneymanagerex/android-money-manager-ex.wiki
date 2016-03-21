@@ -1,14 +1,14 @@
 ## Settings
 
 - General
+  - Language: application language
   - User Name: set the user name
 <li>Date Format: Set the display format of the date</li>
 <li>Base Currency: Set the base currency</li>
 <li>Financial Year Start Day: Set the starting day (1-31) of the financial year</li>
 <li>Month Financial Year Start: Set the starting month of the financial year</li>
 <li>Schedule Check Repeating Transaction Overdue: Indicate what time of day the application should check if there are repeating transaction overdue (default 08:00)</li>
-</ul>
-<li>Display</li>
+- Display
 <ul>
 <li>View open account: show only open accounts</li>
 <li>View favorite account: show only favorite accounts</li>
