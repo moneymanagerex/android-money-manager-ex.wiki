@@ -1,9 +1,9 @@
-<a name="Settings"></a>
 ## Settings
+
 <ul>
 <li>General</li>
 <ul>
-<li>User Name: set the user name</li>
+- User Name: set the user name
 <li>Date Format: Set the display format of the date</li>
 <li>Base Currency: Set the base currency</li>
 <li>Financial Year Start Day: Set the starting day (1-31) of the financial year</li>
