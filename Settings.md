@@ -1,9 +1,7 @@
 ## Settings
 
-<ul>
-<li>General</li>
-<ul>
-- User Name: set the user name
+- General
+  - User Name: set the user name
 <li>Date Format: Set the display format of the date</li>
 <li>Base Currency: Set the base currency</li>
 <li>Financial Year Start Day: Set the starting day (1-31) of the financial year</li>
@@ -35,4 +33,3 @@
 <li>Dropbox: <a href="DropboxSync">See the pages dedicated to sync with Dropbox</a></li>
 <li>Donate: if the application is to your liking, you can contribute by making a donation of € 1.50 to the development team.</li>
 <li>Info: show version number of <a href="Home">MoneyManagerEx for Android</a>.</li>
-</ul>
