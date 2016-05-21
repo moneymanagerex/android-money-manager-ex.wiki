@@ -8,16 +8,17 @@
   - [Dropbox Concepts](Dropbox-Concepts)
   - [Setup](Dropbox-synchronization)
   - [FAQ](Dropbox-FAQ)
-- <a href="User Manual#Accounts">Accounts</a>
+- Entities
+  - [Accounts](User Manual#Accounts)
+  - [Categories](Categories)
+  - [Currencies](Currencies)
+  - <a href="User Manual#Payees">Payees</a>
 - [Transactions](Transactions)
   - [Account Transactions List](Account Transactions List)
   - [Void transaction](Void-Transaction)
   - [Delete transaction](Delete-Transaction)
   - [Transfers](Transfers)
   - [Transaction Status Filter](Transaction Status Filter)
-- [Categories](Categories)
-- [Currencies](Currencies)
-- <a href="User Manual#Payees">Payees</a>
 - [Recurring Transactions](Recurring Transactions)
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 - [Asset Allocation](Asset Allocation)
