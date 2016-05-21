@@ -6,6 +6,14 @@ The currencies can be added, edited, and deleted from the Drawer â†’ Entities â†
 
 <img src="http://i.imgur.com/7rdTR4M.png" width="200px" />
 
+The currency list is divided into two groups:
+- Active Currencies, listing only the currencies used in the visible accounts, and
+- Inactive Currencies, listing all other available currencies.
+
+This separation is used when updating the currency exchange rates, offering an option to update only the active currencies' rates.
+
+<img src="http://i.imgur.com/WQBcAcv.png" width="200px" />
+
 For the creation of a currency record, the following fields may be set:
 
 - Currency Name
