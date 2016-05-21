@@ -1,8 +1,10 @@
 # Currencies
 
-<a href="Home">MoneyManagerEx for Android</a> can be used in all the nations of the world. The application by default supports the majority of the world currencies. In case the user's local currency is not found in the list of supported currencies, the user can manually add one or more currencies to the list. These will then be available for selection as the account currencies, and for the calculation of transfers that involve currency exchange.
+<a href="Home">MoneyManagerEx for Android</a> can be used worldwide. The application by default supports the majority of the existing currencies. In case the user's local currency is not found in the list of supported currencies, the user can manually add currencies to their list. These will then be available for selection as the account currencies, and for the calculation of transfers that involve currency exchange.
 
-The currencies can be added, edited, and deleted from the Drawer → Entities → Currency.
+The currencies can be added, edited, and deleted from the Drawer → Entities → Currency menu.
+
+<img src="http://i.imgur.com/7rdTR4M.png" width="200px" />
 
 For the creation of a currency record, the following fields may be set:
 
