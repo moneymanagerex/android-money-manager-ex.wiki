@@ -16,7 +16,7 @@ The form is fairly intuitive and the order of actions flows from top to bottom. 
 Next, choose the provider you wish to use.
 
 <img src="https://i.imgur.com/Mx0p9Ts.png" width="200px" />
-<img src="https://i.imgur.com/TOjRM42b.jpg" width="200px" />
+<img src="https://i.imgur.com/TOjRM42.png" width="200px" />
 
 Then select the remote file you want to synchronize by tapping the Remote File option.
 
