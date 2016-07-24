@@ -10,6 +10,8 @@ In order to synchronize with any of the available services, an initialization of
 
 The form is fairly intuitive and the order of actions flows from top to bottom. To enable synchronization, tap the check box on top.
 
+<img src="http://i.imgur.com/ea1fjGi.png" width="200px" />
+
 Next, choose the provider you wish to use.
 
 Then select the remote file you want to synchronize.
