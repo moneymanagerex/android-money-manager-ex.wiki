@@ -21,3 +21,9 @@ Next, choose the provider you wish to use.
 Then select the remote file you want to synchronize by tapping the Remote File option.
 
 Once selected, the initial synchronization will trigger automatically and the remote file will be initially downloaded. The file is stored locally in the device's internal storage, in the folder named `MoneyManagerEx/sync`. This process will set your active database to the local file copy.
+
+If, at a later stage, you want to use another database from the cloud, simply change the Remote File setting and this will download the selected file to the local storage and will set the newly selected database as the active one.
+
+Quick switching between the databases (and their corresponding remote locations) is possible via the Open Database option in the navigation drawer.
+
+<img src="https://i.imgur.com/P5Ex2xg.png" width="200px" />
