@@ -19,7 +19,7 @@
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
 - [Asset Allocation](Asset Allocation)
 - [Settings](Settings)
-- <a href="User Manual#FAQ">FAQ</a>
+- [[FAQ]]
 - [Search](Search)
 
 ## <a name="Introduction"></a>Introduction
