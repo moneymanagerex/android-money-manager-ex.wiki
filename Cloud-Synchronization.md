@@ -1,6 +1,7 @@
 Money Manager Ex for Android is using Dropbox service to synchronize your data with other devices.
 
 - [Dropbox Concepts](Dropbox-Concepts)
+- [Setup Synchronization](Setup-CloudRail)
 - [Cloud Sync vs Open Database](Cloud-Sync-vs-Open-Database)
 - [FAQ](Dropbox-FAQ)
 
