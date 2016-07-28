@@ -1,26 +1,26 @@
 # Money Manager Ex for Android
 
 - <a href="User Manual#Introduction">Introduction</a>
-- <a href="User Manual#Concepts">Concepts</a>
-- [Database](Database)
-- [Cloud Synchronization](Cloud-Synchronization)
+- [[Concepts]]
+- [[Database]]
+- [[Cloud Synchronization]]
 - Entities
   - [Accounts](User Manual#Accounts)
   - [Categories](Categories)
   - [Currencies](Currencies)
   - <a href="User Manual#Payees">Payees</a>
-- [Transactions](Transactions)
+- [[Transactions]]
   - [Account Transactions List](Account Transactions List)
   - [Void transaction](Void-Transaction)
   - [Delete transaction](Delete-Transaction)
   - [Transfers](Transfers)
   - [Transaction Status Filter](Transaction Status Filter)
-- [Recurring Transactions](Recurring Transactions)
+- [[Recurring Transactions]]
 <li><a href="User Manual#Transaction_Filter">Transaction Filter</a></li>
-- [Asset Allocation](Asset Allocation)
-- [Settings](Settings)
+- [[Asset Allocation]]
+- [[Settings]]
 - [[FAQ]]
-- [Search](Search)
+- [[Search]]
 
 ## <a name="Introduction"></a>Introduction
 
@@ -32,18 +32,6 @@ Think of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a
 <p></p>
 <strong>With <a href="Home">MoneyManagerEx for Android</a>, and synchronization via Dropbox, you can keep under control your finances, no matter where you will find.</strong>
 <p></p>
-
-## <a name="Concepts"></a>Concepts
-<a href="Home">MoneyManagerEx</a> is organizing the finance real through the concepts of operations.
-<p></p>
-<strong>Deposit</strong> (Income): when you receive money from someone, or a service we provide for the sale of a product.<br>
-<strong>Withdrawal</strong> (Expenses): when you spend money for a service that uses or to purchase a product.<br>
-<strong>Payees</strong>: are all those who give or receive money from us.<br>
-<strong>Accounts</strong>: are all places where we keep the money, such as banks, several institutions or even our pockets.<br>
-<strong>Transaction</strong>: when we spend or receive money.<br>
-<strong>Category</strong>: identifies the reason for the transaction income or expense.<br>
-<strong>Transfer</strong>: transfer money from one place to another.<br>
-<strong>Currency</strong>: used to perform the transactions.<br>
 
 ## <a name="Accounts"></a>Accounts
 
