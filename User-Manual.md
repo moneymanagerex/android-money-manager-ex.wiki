@@ -5,9 +5,6 @@
 - [Database](User Manual#Database)
   - <a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a>
 - [Cloud Synchronization](Cloud-Synchronization)
-  - [Dropbox Concepts](Dropbox-Concepts)
-  - [Setup](Setup-CloudRail)
-  - [FAQ](Dropbox-FAQ)
 - Entities
   - [Accounts](User Manual#Accounts)
   - [Categories](Categories)
