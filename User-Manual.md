@@ -2,8 +2,7 @@
 
 - <a href="User Manual#Introduction">Introduction</a>
 - <a href="User Manual#Concepts">Concepts</a>
-- [Database](User Manual#Database)
-  - <a href="User Manual#Encrypted_Database">Encrypted Database on MoneyManagerEx for Android</a>
+- [Database](Database)
 - [Cloud Synchronization](Cloud-Synchronization)
 - Entities
   - [Accounts](User Manual#Accounts)
@@ -45,16 +44,6 @@ Think of MoneyManagerEx and <strong><a href="Home">MoneyManagerEx for Android</a
 <strong>Category</strong>: identifies the reason for the transaction income or expense.<br>
 <strong>Transfer</strong>: transfer money from one place to another.<br>
 <strong>Currency</strong>: used to perform the transactions.<br>
-
-## <a name="Database"></a>Database
-
-The database that <a href="Home">MoneyManagerEx for Android</a> generates, known as the <strong>.mmb</strong> file, becomes an important file for you to maintain. Depending on circumstances, security features such as encryption can be employed, which is recognized as a <strong>.emb</strong> file. This is where we can attach a password to the database, and will require a password every time <a href="Home">MoneyManagerEx for Android</a> is opened.
-<strong><em>Unfortunately, the encryption features of the database <span style="color:red;background-color:yellow;">WIKI PARSE WARNING: unterminated '_'!</span></em></strong>.emb* is not yet available for the Android version_<strong></strong>
-
-### <a name="Encrypted_Database"></a>Encrypted Database
-
-<strong>Important: <em><a href="Home">MoneyManagerEx for Android</a> is not currently able to open the encrypted database (. Emb). Why? Android SQLite does not provide  encryption of databases, and unfortunately is not yet available a porting library wxSQLite on Android.</em></strong><br>
-<a href="Home">MoneyManagerEx for Android</a>, has a feature that allows you to enter a Passcode to protect the data on your device.
 
 ## <a name="Accounts"></a>Accounts
 
