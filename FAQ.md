@@ -1,7 +1,4 @@
-Frequently Asked Questions
-
-- **How do I set up cloud synchronization?**  
-Please have a look at the [[Cloud Synchronization]] page for detailed description and instructions.
+# General
 
 - **My local currency is not available in <a href="Home">MoneyManagerEx for Android</a> . How do I use it?**  
 In <a href="Home">MoneyManagerEx for Android</a> the main world currencies have been inserted. However you can add a new currency at any time. <a href="User Manual#Currencies">See the instructions on currencies</a>
@@ -14,6 +11,8 @@ You can help the development team by participating in the project <a href="Home"
 
 # Synchronization
 
+- **How do I set up cloud synchronization?**  
+Please have a look at the [[Cloud Synchronization]] page for detailed description and instructions.
 - **I can not connect with Dropbox, or MoneyManagerEx does not sync?**  
 The first thing you need to do is send us an email at <a href="android.money.manager.ex@gmail.com">android.money.manager.ex@gmail.com</a> describing the problem. In the meantime, if you want to synchronize your database with MoneyManagerEx for Android, you will need to use other applications for this purpose, like <a href="http://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite">FolderSync</a>, <a href="http://play.google.com/store/apps/details?id=com.ttxapps.dropsync">Dropsync</a> or search an application <a href="https://play.google.com/store/search?q=dropbox+synchronization&c=apps&price=0">Google Play</a>.
 <li>
