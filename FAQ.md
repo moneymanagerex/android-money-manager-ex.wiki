@@ -1,6 +1,6 @@
 Frequently Asked Questions
 
-- **How do I set up cloud synchronization?**
+- **How do I set up cloud synchronization?**  
 Please have a look at the [[Cloud Synchronization]] page for detailed description and instructions.
 
 <strong>Q. </strong>My local currency is not available in <a href="Home">MoneyManagerEx for Android</a> . How do I use it?<br>
