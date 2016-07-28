@@ -24,7 +24,7 @@ MoneyManagerEx for Android currently supports the four most popular cloud storag
   <li>Google Drive</li>
   <li>OneDrive</li>
   <li>Box</li>
-</ul>  
+</ul>
 If you want to use the database with other cloud storage services, you'll want to locate on Google Play the application that allows you to synchronize with your service. The database will be saved in the external memory of the device, and then open with MoneyManagerEx for Android
 - <b>Q. </b>After a sync I no longer see my data. I lost all the data in my database?<br><b>A. </b>Do not worry, you have not lost anything! In rare cases it is possible that, when you synchronize the database, the file is not downloaded properly and it is no longer readable by MoneyManagerEx for Android. In these cases, you will need to force a download of the database from dropbox. If the database still does not open, we recommend that you delete the files in /com.money.manager.ex/dropbox/ and retry the forced download of the files from Dropbox.
 - <b>Q. </b>Can I restore a previous version of the database?<br><b>A. </b>Of course I do. Dropbox keeps all versions of all your files. <a href="https://www.dropbox.com/help/11/">Here you can find the Dropbox guide on how restore file</a>
