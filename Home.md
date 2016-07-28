@@ -1,3 +1,5 @@
+General information about the MoneyManagerEx for Android is available on the homepage - https://android.moneymanagerex.org
+
 See our [User Manual](User-Manual) for the description of the app functionality. Beta version is explained [here](Beta Version).
 
 <b>Money Manager Ex</b> is a free, open-source, cross-platform, easy-to-use personal finance software. It primarily helps organize one's finances and keeps track of where, when and how the money goes. It is also a great tool to get a bird's eye view of your financial worth.
