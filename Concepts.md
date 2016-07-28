@@ -1,0 +1,17 @@
+This page contains the basic concepts and assumptions applied in MoneyManagerEx for Android app.
+
+**Deposit** (Income): A transaction where the money is being received into an account. Indicates income received from another person or organization. May include salary, borrowings, or funds received for services provided or a sale of a product.
+
+**Withdrawal** (Expenses): when you spend money for a service used or for a purchase of a product.
+
+<strong>Payees</strong>: are all those who give or receive money from us.
+
+<strong>Accounts</strong>: are all places where we keep the money, such as banks, several institutions or even our pockets.
+
+<strong>Transaction</strong>: when we spend or receive money.
+
+<strong>Category</strong>: identifies the reason for the transaction income or expense.
+
+<strong>Transfer</strong>: transfer money from one place to another.
+
+<strong>Currency</strong>: used to perform the transactions.
