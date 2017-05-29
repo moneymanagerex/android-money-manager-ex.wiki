@@ -33,7 +33,7 @@ Set up a budget for a year and/or a month. Then compare money spent versus actua
 We provide builds for the most common operating systems: Windows, MacOS and Linux Ubuntu. It's possible to use it also on other OS building it directly from source code.
 
 ☆ <b>DROPBOX SYNCHRONIZATION</b>
-With Dropbox synchronization can keep updated your expenses and incomes on your PCs, notebooks and on all of your Android devices. With the Dropbox synchronization can share your data with other components family.
+With Dropbox synchronization you can always update your expenses and incomes on your PCs, notebooks and on all of your Android devices. With the Dropbox synchronization can share your data with other components family.
 
 ☆ <b>MULTI-LANGUAGE</b>
 If you want to join our translation team: https://crowdin.net/project/android-money-manager-ex and sign in.
