@@ -1,4 +1,4 @@
-[Homepage](http://moneymanagerex.github.io/android-money-manager-ex)
+[Homepage](https://android.moneymanagerex.org)
 
 [Wiki](Home)
 
