@@ -1,46 +1,55 @@
-General information about the MoneyManagerEx for Android is available on the homepage - https://android.moneymanagerex.org
+## General Information about MoneyManagerEx for Android
 
-See our [User Manual](User-Manual) for the description of the app functionality. Beta version is explained [here](Beta-Version).
+Visit the homepage for comprehensive information: [MoneyManagerEx for Android](https://android.moneymanagerex.org)
 
-<b>Money Manager Ex</b> is a free, open-source, cross-platform, easy-to-use personal finance software. It primarily helps organize one's finances and keeps track of where, when and how the money goes. It is also a great tool to get a bird's eye view of your financial worth.
+**User Manual:**
 
-<b>Money Manager Ex</b> includes all the basic features that 90% of users would want to see in a personal finance application. The design goals are to concentrate on simplicity and user-friendliness - something one can use everyday.
+Explore the app's functionality in detail by referring to our [User Manual](User-Manual).
 
-Financial management can become complicated when there is no clear understanding of how much money we are getting, regarded as income as opposed to our expenses. The first step towards better financial health, is to maintain good financial records: it's only when we have a clear understanding of where our money goes, that we can make an informed decision of where to cut back on our expenses. Of course there is no right or wrong answer to how to spend money: here's where personal finance software comes in. It helps to slice/dice the financial data to give better insight into what is going on. Always remember the software can only be as good as the data it has to process. Garbage In Garbage Out. But if you have started thinking of even using Personal finance software, you are well on your way to making every dollar count.
+For insights into the Beta version, click [here](Beta-Version).
 
-☆ <b>ACCOUNTS AND CURRENCIES</b>
-Wizard to simplify creation of accounts and start using MMEX for Android. You have the flexibility of creating accounts in any of the multiple currencies available.
+**Overview:**
 
-☆ <b>TRANSACTIONS</b>
-Take note of all income and expenses in a clear view: divide and highlight them with different statuses. Search, filter, and sort by any field to have a clear situation of bank accounts at any time.
+Money Manager Ex is a free, open-source, cross-platform personal finance software designed to simplify financial organization and tracking. It offers a user-friendly interface aimed at providing a clear view of your financial status.
 
-☆ <b>PAYEES AND CATEGORIES</b>
-Categories indicate the reason an expenditure is made or an income is received. Payees are the people or the institutions that give money or who are paid for goods and services.
+**Key Features:**
 
-☆ <b>RECURRING TRANSACTIONS</b>
-Special transactions set up in order to have the transaction entered into the database at some future date. They generally occur at regular intervals based on a schedule.
+- **Accounts and Currencies:**
+  - Simplified wizard for account creation.
+  - Multiple currency support.
 
-☆ <b>STOCKS</b>
-Track stocks/mutual fund investments grouping them in specific account. Automatically update the portfolio downloading quotes from the preferred website.
+- **Transactions:**
+  - Clear visualization of income and expenses.
+  - Search, filter, and sort transactions easily.
 
-☆ <b>ASSETS</b>
-Track fixed assets and incorporate them within total financial worth. Every single asset could be undervalued/increased by a specific rate per year or left unchanged.
+- **Payees and Categories:**
+  - Categorize expenditures and income sources.
 
-☆ <b>BUDGETING</b>
-Set up a budget for a year and/or a month. Then compare money spent versus actual budget with specific or custom reports.
+- **Recurring Transactions:**
+  - Schedule future transactions at regular intervals.
 
-☆ <b>CROSS PLATFORM</b>
-We provide builds for the most common operating systems: Windows, MacOS and Linux Ubuntu. It's possible to use it also on other OS building it directly from source code.
+- **Stocks:**
+  - Track stock and mutual fund investments.
 
-☆ <b>DROPBOX SYNCHRONIZATION</b>
-With Dropbox synchronization you can always update your expenses and incomes on your PCs, notebooks and on all of your Android devices. With the Dropbox synchronization can share your data with other components family.
+- **Assets:**
+  - Monitor fixed assets and their contribution to your financial worth.
 
-☆ <b>MULTI-LANGUAGE</b>
-If you want to join our translation team: https://crowdin.net/project/android-money-manager-ex and sign in.
+- **Budgeting:**
+  - Set yearly or monthly budgets and compare with actual spending.
 
-☆ <b>CONTACT</b><br/>
-Gmail: android.money.manager.ex@gmail.com<br/>
-G+: http://google.com/+AndroidMoneyManagerEx<br/>
-G+ Community: http://goo.gl/R693Ih<br/>
-Forum: http://forum.moneymanagerex.org/?utm_campaign=Application_Android&utm_medium=PlayStore&utm_source=Website<br/>
-Twitter: https://twitter.com/MMEXForAndroid<br/>
+- **Cross-Platform:**
+  - Available for Windows, MacOS, and Linux Ubuntu.
+
+- **Dropbox Synchronization:**
+  - Sync expenses and incomes across devices via Dropbox.
+
+- **Multi-Language Support:**
+  - Join our translation team [here](https://android-crowdin.moneymanagerex.org/).
+
+**Contact:**
+
+- **Gmail:** android.money.manager.ex@gmail.com
+- **FaceBook:** [MoneyManagerEx](https://www.facebook.com/MoneyManagerEx)
+- **Facebook Community:** [MoneyManagerEx](https://www.facebook.com/groups/1063634928235831)
+- **Forum:** [MoneyManagerEx Forum](http://forum.moneymanagerex.org/?utm_campaign=Application_Android&utm_medium=PlayStore&utm_source=Website)
+- **X/Twitter:** [@MoneyManagerEx](https://twitter.com/MoneyManagerEx)
