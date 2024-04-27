@@ -40,8 +40,11 @@ Money Manager Ex is a free, open-source, cross-platform personal finance softwar
 - **Cross-Platform:**
   - Available for Windows, MacOS, and Linux Ubuntu.
 
-- **Dropbox Synchronization:**
-  - Sync expenses and incomes across devices via Dropbox.
+- **Synchronization:**
+  - Sync expenses and incomes across devices via your cloud.
+
+- **Encryption**
+  - Support for SQLCipher encryption
 
 - **Multi-Language Support:**
   - Join our translation team [here](https://android-crowdin.moneymanagerex.org/).
