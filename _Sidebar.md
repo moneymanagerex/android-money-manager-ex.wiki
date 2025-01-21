@@ -4,4 +4,4 @@
 
 [User Manual](User-Manual)
 
-[How to Release New Version](release_version.md)
+[How to Release New Version](release_version)
