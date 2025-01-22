@@ -1,1 +1,0 @@
-This page is being migrated to http://android.moneymanagerex.org/usermanual/
