@@ -4,9 +4,9 @@ Visit the homepage for comprehensive information: [MoneyManagerEx for Android](h
 
 **User Manual:**
 
-Explore the app's functionality in detail by referring to our [User Manual](User-Manual).
+Explore the app's functionality in detail by referring to our [User Manual](https://android.moneymanagerex.org/usermanual/).
 
-For insights into the Beta version, click [here](Beta-Version).
+For insights into the Beta version, select github pre-release or enter in playstore [beta channel](https://play.google.com/apps/testing/com.money.manager.ex.android)
 
 **Overview:**
 

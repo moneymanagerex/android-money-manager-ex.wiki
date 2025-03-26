@@ -13,14 +13,12 @@ As the release process is getting more and more complex, here is a handy list to
 The app is to be published on
 - [Releases on GitHub](https://github.com/moneymanagerex/android-money-manager-ex/releases): create a Release on GitHub with the latest .apk file. Copy the changelog items.
 - Google Play ([developer console](https://play.google.com/apps/publish))
-- Amazon ([developer console](https://developer.amazon.com/home.html))
-- Update the [demo app](https://appetize.io/) with the latest build.
 
 ## Release Notes
 
 - [Milestone on GitHub](https://github.com/moneymanagerex/android-money-manager-ex/milestones). Set the current version number in the version page on GitHub. A version contains all the linked issues on GitHub.
 - [Twitter](https://twitter.com/mmexforandroid)
-- www.moneymanagerex.org
+
 
 # Schedule 
 
