@@ -1,3 +1,6 @@
+> [!WARNING]
+> Obsolete information. Need to be updated
+
 ## Settings
 
 - General
